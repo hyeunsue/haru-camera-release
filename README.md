@@ -4,7 +4,7 @@ AI 촬영 가이드 · 실시간 뷰티 · AI 진단 · 헤어 컬러 · 사진 
 
 ## 다운로드
 
-**[haru.apk 받기 (최신 버전)](https://github.com/hyeunsue/haru-camera-release/releases/latest/download/haru.apk)**
+**[haru.apk 받기 (v2.4)](https://github.com/hyeunsue/haru-camera-release/raw/main/haru.apk)**
 
 ## 설치 방법
 
